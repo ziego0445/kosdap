@@ -1,40 +1,7 @@
 {
-  "generatedAt": "2026-11-27T15:01:58.918471+00:00",
+  "generatedAt": "2026-11-28T18:37:24.658169+00:00",
   "lookbackDays": 30,
   "rows": [
-    {
-      "corpCode": "01835944",
-      "corpName": "이스트엔드",
-      "stockCode": "0230E0",
-      "market": "코넥스",
-      "pefNetBuyShares": 1118300,
-      "pefNetBuyRatioPercent": 23.27,
-      "pefNetBuyValueKrw": 0,
-      "pefNetBuyValueIsPartial": true,
-      "pefReporters": [
-        "가이아벤처파트너스",
-        "캡스톤파트너스"
-      ],
-      "latestReportDate": "2026-10-30",
-      "latestReportReason": "코넥스 상장에 따른 신규보고"
-    },
-    {
-      "corpCode": "01543043",
-      "corpName": "티앤이코리아",
-      "stockCode": "0053F0",
-      "market": "코스닥",
-      "pefNetBuyShares": 2597234,
-      "pefNetBuyRatioPercent": 22.87,
-      "pefNetBuyValueKrw": 25850249190,
-      "pefNetBuyValueIsPartial": true,
-      "pefReporters": [
-        "SV인베스트먼트",
-        "브이플랫폼인베스트먼트",
-        "앨리스파트너스 11호 벤처투자조합"
-      ],
-      "latestReportDate": "2026-11-03",
-      "latestReportReason": "신규상장"
-    },
     {
       "corpCode": "01835829",
       "corpName": "바로팜",
@@ -58,8 +25,8 @@
       "market": "코스닥",
       "pefNetBuyShares": 2035918,
       "pefNetBuyRatioPercent": 16.87,
-      "pefNetBuyValueKrw": 20872806340,
-      "pefNetBuyValueIsPartial": false,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": true,
       "pefReporters": [
         "심본투자파트너스",
         "심본투자파트너스 1호 투자조합",
@@ -75,7 +42,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 3576607,
       "pefNetBuyRatioPercent": 16.18,
-      "pefNetBuyValueKrw": 5633156025,
+      "pefNetBuyValueKrw": 5837022624,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "에버코어인베스트먼트홀딩스"
@@ -84,13 +51,29 @@
       "latestReportReason": "전환사채권 취득 및 전환청구권 행사에 따른 변동보고"
     },
     {
+      "corpCode": "01543043",
+      "corpName": "티앤이코리아",
+      "stockCode": "0053F0",
+      "market": "코스닥",
+      "pefNetBuyShares": 1425042,
+      "pefNetBuyRatioPercent": 12.55,
+      "pefNetBuyValueKrw": 25850249190,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "SV인베스트먼트",
+        "앨리스파트너스 11호 벤처투자조합"
+      ],
+      "latestReportDate": "2026-11-03",
+      "latestReportReason": "신규상장"
+    },
+    {
       "corpCode": "01863318",
       "corpName": "넥스아이",
       "stockCode": "493410",
       "market": "코스닥",
       "pefNetBuyShares": 5671672,
       "pefNetBuyRatioPercent": 12.37,
-      "pefNetBuyValueKrw": 22385563110,
+      "pefNetBuyValueKrw": 24586698120,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "DSC인베스트먼트",
@@ -152,7 +135,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 1668703,
       "pefNetBuyRatioPercent": 9.41,
-      "pefNetBuyValueKrw": 8677255600,
+      "pefNetBuyValueKrw": 8460324210,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "티앤케이나우에어로디펜스사모투자"
@@ -176,19 +159,19 @@
       "latestReportReason": "전환사채 인수"
     },
     {
-      "corpCode": "02032951",
-      "corpName": "에스케이증권제14호기업인수목적",
-      "stockCode": "0205H0",
-      "market": "코스닥",
-      "pefNetBuyShares": 500000,
-      "pefNetBuyRatioPercent": 6.98,
-      "pefNetBuyValueKrw": 937000000,
-      "pefNetBuyValueIsPartial": false,
+      "corpCode": "01835944",
+      "corpName": "이스트엔드",
+      "stockCode": "0230E0",
+      "market": "코넥스",
+      "pefNetBuyShares": 319500,
+      "pefNetBuyRatioPercent": 6.65,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": true,
       "pefReporters": [
-        "메이슨캐피탈"
+        "가이아벤처파트너스"
       ],
-      "latestReportDate": "2026-10-29",
-      "latestReportReason": "신규상장"
+      "latestReportDate": "2026-10-30",
+      "latestReportReason": "코넥스 상장에 따른 신규보고"
     },
     {
       "corpCode": "01142075",
@@ -212,28 +195,13 @@
       "market": "코스닥",
       "pefNetBuyShares": 745458,
       "pefNetBuyRatioPercent": 5.2,
-      "pefNetBuyValueKrw": 2929649940,
+      "pefNetBuyValueKrw": 3153287340,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "지앤텍벤처투자"
       ],
       "latestReportDate": "2026-11-25",
       "latestReportReason": "코스닥시장 신규 상장"
-    },
-    {
-      "corpCode": "01749559",
-      "corpName": "엠에스바이오",
-      "stockCode": "0013Y0",
-      "market": "코스닥",
-      "pefNetBuyShares": 1353689,
-      "pefNetBuyRatioPercent": 4.98,
-      "pefNetBuyValueKrw": 12277959230,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "아이비케이키움중소중견점프업사모투자"
-      ],
-      "latestReportDate": "2026-10-29",
-      "latestReportReason": "코스닥 신규상장으로 인한 신규보고 및 장내 매도"
     },
     {
       "corpCode": "00579342",
@@ -302,13 +270,43 @@
       "market": "코스피",
       "pefNetBuyShares": 107519,
       "pefNetBuyRatioPercent": 0.71,
-      "pefNetBuyValueKrw": 196114656,
+      "pefNetBuyValueKrw": 186545465,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "디앤디파트너스"
       ],
       "latestReportDate": "2026-11-27",
       "latestReportReason": "장내매수"
+    },
+    {
+      "corpCode": "00152437",
+      "corpName": "케이프",
+      "stockCode": "064820",
+      "market": "코스닥",
+      "pefNetBuyShares": 1749,
+      "pefNetBuyRatioPercent": 0.05,
+      "pefNetBuyValueKrw": 10494000,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "템퍼스인베스트먼트"
+      ],
+      "latestReportDate": "2026-11-12",
+      "latestReportReason": "특별관계자 최철은의 장내매수에 따른 변동보고"
+    },
+    {
+      "corpCode": "00233653",
+      "corpName": "한국토지신탁",
+      "stockCode": "034830",
+      "market": "코스피",
+      "pefNetBuyShares": 46392,
+      "pefNetBuyRatioPercent": 0.02,
+      "pefNetBuyValueKrw": 44397144,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "엠케이인베스트먼트"
+      ],
+      "latestReportDate": "2026-11-13",
+      "latestReportReason": " 보고자 및 특별관계자의 \n보유주식등에 관한 계약 변경"
     }
   ]
 }
