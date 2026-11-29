@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:37:24.658169+00:00",
+  "generatedAt": "2026-11-29T21:49:25.579424+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -49,22 +49,6 @@
       ],
       "latestReportDate": "2026-11-27",
       "latestReportReason": "전환사채권 취득 및 전환청구권 행사에 따른 변동보고"
-    },
-    {
-      "corpCode": "01543043",
-      "corpName": "티앤이코리아",
-      "stockCode": "0053F0",
-      "market": "코스닥",
-      "pefNetBuyShares": 1425042,
-      "pefNetBuyRatioPercent": 12.55,
-      "pefNetBuyValueKrw": 25850249190,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "SV인베스트먼트",
-        "앨리스파트너스 11호 벤처투자조합"
-      ],
-      "latestReportDate": "2026-11-03",
-      "latestReportReason": "신규상장"
     },
     {
       "corpCode": "01863318",
@@ -159,19 +143,19 @@
       "latestReportReason": "전환사채 인수"
     },
     {
-      "corpCode": "01835944",
-      "corpName": "이스트엔드",
-      "stockCode": "0230E0",
-      "market": "코넥스",
-      "pefNetBuyShares": 319500,
-      "pefNetBuyRatioPercent": 6.65,
-      "pefNetBuyValueKrw": 0,
-      "pefNetBuyValueIsPartial": true,
+      "corpCode": "01543043",
+      "corpName": "티앤이코리아",
+      "stockCode": "0053F0",
+      "market": "코스닥",
+      "pefNetBuyShares": 913185,
+      "pefNetBuyRatioPercent": 8.04,
+      "pefNetBuyValueKrw": 17368778700,
+      "pefNetBuyValueIsPartial": false,
       "pefReporters": [
-        "가이아벤처파트너스"
+        "앨리스파트너스 11호 벤처투자조합"
       ],
-      "latestReportDate": "2026-10-30",
-      "latestReportReason": "코넥스 상장에 따른 신규보고"
+      "latestReportDate": "2026-11-03",
+      "latestReportReason": "신규상장"
     },
     {
       "corpCode": "01142075",
@@ -307,6 +291,21 @@
       ],
       "latestReportDate": "2026-11-13",
       "latestReportReason": " 보고자 및 특별관계자의 \n보유주식등에 관한 계약 변경"
+    },
+    {
+      "corpCode": "00475985",
+      "corpName": "시너지이노베이션",
+      "stockCode": "048870",
+      "market": "코스닥",
+      "pefNetBuyShares": 0,
+      "pefNetBuyRatioPercent": 0.0,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "시너지파트너스"
+      ],
+      "latestReportDate": "2026-11-20",
+      "latestReportReason": "주식담보대출 연장"
     }
   ]
 }
