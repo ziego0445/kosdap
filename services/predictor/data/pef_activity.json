@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T03:28:23.993470+00:00",
+  "generatedAt": "2026-12-01T21:43:14.006903+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -233,6 +233,21 @@
       "latestReportReason": "장내매매에 따른 보유주식 수 변동"
     },
     {
+      "corpCode": "00109824",
+      "corpName": "대림통상",
+      "stockCode": "006570",
+      "market": "코스피",
+      "pefNetBuyShares": 181733,
+      "pefNetBuyRatioPercent": 1.2,
+      "pefNetBuyValueKrw": 337199885,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "디앤디파트너스"
+      ],
+      "latestReportDate": "2026-12-01",
+      "latestReportReason": "장내매수"
+    },
+    {
       "corpCode": "00626011",
       "corpName": "아이텍",
       "stockCode": "119830",
@@ -261,21 +276,6 @@
       ],
       "latestReportDate": "2026-11-23",
       "latestReportReason": "1. 보고자 및 특별관계자의 신주인수권증서 장외매도 계약 체결      및 특별관계자의 담보 대출 일부 상환에 따른 변경 보고\n2. 특별관계자의 장내거래에 따른 변동 보고"
-    },
-    {
-      "corpCode": "00109824",
-      "corpName": "대림통상",
-      "stockCode": "006570",
-      "market": "코스피",
-      "pefNetBuyShares": 107519,
-      "pefNetBuyRatioPercent": 0.71,
-      "pefNetBuyValueKrw": 186545465,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "디앤디파트너스"
-      ],
-      "latestReportDate": "2026-11-27",
-      "latestReportReason": "장내매수"
     },
     {
       "corpCode": "00152437",
