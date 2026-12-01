@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:49:25.579424+00:00",
+  "generatedAt": "2026-12-01T03:28:23.993470+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -188,6 +188,21 @@
       "latestReportReason": "코스닥시장 신규 상장"
     },
     {
+      "corpCode": "01137383",
+      "corpName": "카카오게임즈",
+      "stockCode": "293490",
+      "market": "코스닥",
+      "pefNetBuyShares": 4002606,
+      "pefNetBuyRatioPercent": 3.85,
+      "pefNetBuyValueKrw": 53474816160,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "엘트리플에이인베스트먼트"
+      ],
+      "latestReportDate": "2026-11-30",
+      "latestReportReason": "특별관계자 변동, 장내 매수, 주식매매계약 체결 및 주식매매거래 종결(장외 매수), 근질권설정계약 체결"
+    },
+    {
       "corpCode": "00579342",
       "corpName": "영광",
       "stockCode": "359410",
@@ -291,21 +306,6 @@
       ],
       "latestReportDate": "2026-11-13",
       "latestReportReason": " 보고자 및 특별관계자의 \n보유주식등에 관한 계약 변경"
-    },
-    {
-      "corpCode": "00475985",
-      "corpName": "시너지이노베이션",
-      "stockCode": "048870",
-      "market": "코스닥",
-      "pefNetBuyShares": 0,
-      "pefNetBuyRatioPercent": 0.0,
-      "pefNetBuyValueKrw": 0,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "시너지파트너스"
-      ],
-      "latestReportDate": "2026-11-20",
-      "latestReportReason": "주식담보대출 연장"
     }
   ]
 }
