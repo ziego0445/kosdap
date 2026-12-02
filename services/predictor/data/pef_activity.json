@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:43:14.006903+00:00",
+  "generatedAt": "2026-12-02T17:04:15.026045+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -218,6 +218,21 @@
       "latestReportReason": "발행회사의 코스닥 신규상장에 따른 신규보고"
     },
     {
+      "corpCode": "00684802",
+      "corpName": "에이플러스에셋",
+      "stockCode": "244920",
+      "market": "코스피",
+      "pefNetBuyShares": 371341,
+      "pefNetBuyRatioPercent": 1.64,
+      "pefNetBuyValueKrw": 5228481280,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "얼라인파트너스자산운용"
+      ],
+      "latestReportDate": "2026-12-02",
+      "latestReportReason": "장내매수에 따른 보유주식수 변동"
+    },
+    {
       "corpCode": "00360036",
       "corpName": "백금T&A",
       "stockCode": "046310",
@@ -291,21 +306,6 @@
       ],
       "latestReportDate": "2026-11-12",
       "latestReportReason": "특별관계자 최철은의 장내매수에 따른 변동보고"
-    },
-    {
-      "corpCode": "00233653",
-      "corpName": "한국토지신탁",
-      "stockCode": "034830",
-      "market": "코스피",
-      "pefNetBuyShares": 46392,
-      "pefNetBuyRatioPercent": 0.02,
-      "pefNetBuyValueKrw": 44397144,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "엠케이인베스트먼트"
-      ],
-      "latestReportDate": "2026-11-13",
-      "latestReportReason": " 보고자 및 특별관계자의 \n보유주식등에 관한 계약 변경"
     }
   ]
 }
