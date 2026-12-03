@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:04:15.026045+00:00",
+  "generatedAt": "2026-12-03T18:47:04.710703+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -143,21 +143,6 @@
       "latestReportReason": "전환사채 인수"
     },
     {
-      "corpCode": "01543043",
-      "corpName": "티앤이코리아",
-      "stockCode": "0053F0",
-      "market": "코스닥",
-      "pefNetBuyShares": 913185,
-      "pefNetBuyRatioPercent": 8.04,
-      "pefNetBuyValueKrw": 17368778700,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "앨리스파트너스 11호 벤처투자조합"
-      ],
-      "latestReportDate": "2026-11-03",
-      "latestReportReason": "신규상장"
-    },
-    {
       "corpCode": "01142075",
       "corpName": "핑거",
       "stockCode": "163730",
@@ -224,7 +209,7 @@
       "market": "코스피",
       "pefNetBuyShares": 371341,
       "pefNetBuyRatioPercent": 1.64,
-      "pefNetBuyValueKrw": 5228481280,
+      "pefNetBuyValueKrw": 5209914230,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "얼라인파트너스자산운용"
@@ -291,6 +276,21 @@
       ],
       "latestReportDate": "2026-11-23",
       "latestReportReason": "1. 보고자 및 특별관계자의 신주인수권증서 장외매도 계약 체결      및 특별관계자의 담보 대출 일부 상환에 따른 변경 보고\n2. 특별관계자의 장내거래에 따른 변동 보고"
+    },
+    {
+      "corpCode": "00145437",
+      "corpName": "아센디오",
+      "stockCode": "012170",
+      "market": "코스피",
+      "pefNetBuyShares": 5750,
+      "pefNetBuyRatioPercent": 0.06,
+      "pefNetBuyValueKrw": 20757500,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "에스투인베스트먼트01"
+      ],
+      "latestReportDate": "2026-12-03",
+      "latestReportReason": "1. 특별관계자 추가\n2. 공동보유 계약"
     },
     {
       "corpCode": "00152437",
