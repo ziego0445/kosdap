@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-03T18:47:04.710703+00:00",
+  "generatedAt": "2026-12-04T18:27:16.743660+00:00",
   "lookbackDays": 30,
   "rows": [
+    {
+      "corpCode": "00105156",
+      "corpName": "극동유화",
+      "stockCode": "014530",
+      "market": "코스피",
+      "pefNetBuyShares": 9878169,
+      "pefNetBuyRatioPercent": 22.08,
+      "pefNetBuyValueKrw": 30079024605,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "피에스에이케이디에너지밸류사모투자"
+      ],
+      "latestReportDate": "2026-12-04",
+      "latestReportReason": "전환사채(CB)인수에 따른 신규 보고"
+    },
     {
       "corpCode": "01835829",
       "corpName": "바로팜",
@@ -119,7 +134,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 1668703,
       "pefNetBuyRatioPercent": 9.41,
-      "pefNetBuyValueKrw": 8460324210,
+      "pefNetBuyValueKrw": 9127805410,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "티앤케이나우에어로디펜스사모투자"
@@ -164,7 +179,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 745458,
       "pefNetBuyRatioPercent": 5.2,
-      "pefNetBuyValueKrw": 3153287340,
+      "pefNetBuyValueKrw": 2929649940,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "지앤텍벤처투자"
@@ -284,28 +299,13 @@
       "market": "코스피",
       "pefNetBuyShares": 5750,
       "pefNetBuyRatioPercent": 0.06,
-      "pefNetBuyValueKrw": 20757500,
+      "pefNetBuyValueKrw": 20240000,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "에스투인베스트먼트01"
       ],
       "latestReportDate": "2026-12-03",
       "latestReportReason": "1. 특별관계자 추가\n2. 공동보유 계약"
-    },
-    {
-      "corpCode": "00152437",
-      "corpName": "케이프",
-      "stockCode": "064820",
-      "market": "코스닥",
-      "pefNetBuyShares": 1749,
-      "pefNetBuyRatioPercent": 0.05,
-      "pefNetBuyValueKrw": 10494000,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "템퍼스인베스트먼트"
-      ],
-      "latestReportDate": "2026-11-12",
-      "latestReportReason": "특별관계자 최철은의 장내매수에 따른 변동보고"
     }
   ]
 }
