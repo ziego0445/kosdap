@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:27:16.743660+00:00",
+  "generatedAt": "2026-12-05T17:43:53.033284+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -9,7 +9,7 @@
       "market": "코스피",
       "pefNetBuyShares": 9878169,
       "pefNetBuyRatioPercent": 22.08,
-      "pefNetBuyValueKrw": 30079024605,
+      "pefNetBuyValueKrw": 29585116155,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "피에스에이케이디에너지밸류사모투자"
@@ -82,22 +82,6 @@
       "latestReportReason": "신규 상장 및 장내 매도"
     },
     {
-      "corpCode": "01956751",
-      "corpName": "래블업",
-      "stockCode": "0147B0",
-      "market": "코스닥",
-      "pefNetBuyShares": 1535268,
-      "pefNetBuyRatioPercent": 10.53,
-      "pefNetBuyValueKrw": 17311787880,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "LB인베스트먼트",
-        "케이투인베스트먼트파트너스"
-      ],
-      "latestReportDate": "2026-11-10",
-      "latestReportReason": "코스닥시장 상장에 따른 신규 보고 및 장내매도에 따른 보유지분 변동"
-    },
-    {
       "corpCode": "00106313",
       "corpName": "금호건설",
       "stockCode": "002990",
@@ -111,21 +95,6 @@
       ],
       "latestReportDate": "2026-11-06",
       "latestReportReason": "제304회 후순위 무기명식 무보증 사모 전환사채(신종자본증권) 인수(신규보고)"
-    },
-    {
-      "corpCode": "00102140",
-      "corpName": "케이아이이",
-      "stockCode": "009140",
-      "market": "코스피",
-      "pefNetBuyShares": 800779,
-      "pefNetBuyRatioPercent": 9.96,
-      "pefNetBuyValueKrw": 7743532930,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "케이일레븐파트너스"
-      ],
-      "latestReportDate": "2026-11-05",
-      "latestReportReason": "무상증자에 따른 보유주식 변동 보고"
     },
     {
       "corpCode": "01025617",
@@ -186,6 +155,21 @@
       ],
       "latestReportDate": "2026-11-25",
       "latestReportReason": "코스닥시장 신규 상장"
+    },
+    {
+      "corpCode": "01956751",
+      "corpName": "래블업",
+      "stockCode": "0147B0",
+      "market": "코스닥",
+      "pefNetBuyShares": 638768,
+      "pefNetBuyRatioPercent": 4.38,
+      "pefNetBuyValueKrw": 8086802880,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "케이투인베스트먼트파트너스"
+      ],
+      "latestReportDate": "2026-11-10",
+      "latestReportReason": "코스닥시장 상장에 따른 신규 보고 및 장내매도에 따른 보유지분 변동"
     },
     {
       "corpCode": "01137383",
@@ -306,6 +290,21 @@
       ],
       "latestReportDate": "2026-12-03",
       "latestReportReason": "1. 특별관계자 추가\n2. 공동보유 계약"
+    },
+    {
+      "corpCode": "00152437",
+      "corpName": "케이프",
+      "stockCode": "064820",
+      "market": "코스닥",
+      "pefNetBuyShares": 1749,
+      "pefNetBuyRatioPercent": 0.05,
+      "pefNetBuyValueKrw": 10494000,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "템퍼스인베스트먼트"
+      ],
+      "latestReportDate": "2026-11-12",
+      "latestReportReason": "특별관계자 최철은의 장내매수에 따른 변동보고"
     }
   ]
 }
