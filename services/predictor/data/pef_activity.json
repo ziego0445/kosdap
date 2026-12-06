@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:43:53.033284+00:00",
+  "generatedAt": "2026-12-06T21:23:59.000709+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -80,21 +80,6 @@
       ],
       "latestReportDate": "2026-11-20",
       "latestReportReason": "신규 상장 및 장내 매도"
-    },
-    {
-      "corpCode": "00106313",
-      "corpName": "금호건설",
-      "stockCode": "002990",
-      "market": "코스피",
-      "pefNetBuyShares": 4223328,
-      "pefNetBuyRatioPercent": 10.18,
-      "pefNetBuyValueKrw": 33490991040,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "우리엔에이치동반성장1호사모투자"
-      ],
-      "latestReportDate": "2026-11-06",
-      "latestReportReason": "제304회 후순위 무기명식 무보증 사모 전환사채(신종자본증권) 인수(신규보고)"
     },
     {
       "corpCode": "01025617",
@@ -217,21 +202,6 @@
       "latestReportReason": "장내매수에 따른 보유주식수 변동"
     },
     {
-      "corpCode": "00360036",
-      "corpName": "백금T&A",
-      "stockCode": "046310",
-      "market": "코스닥",
-      "pefNetBuyShares": 221546,
-      "pefNetBuyRatioPercent": 1.35,
-      "pefNetBuyValueKrw": 583773710,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "차파트너스자산운용"
-      ],
-      "latestReportDate": "2026-11-06",
-      "latestReportReason": "장내매매에 따른 보유주식 수 변동"
-    },
-    {
       "corpCode": "00109824",
       "corpName": "대림통상",
       "stockCode": "006570",
@@ -305,6 +275,36 @@
       ],
       "latestReportDate": "2026-11-12",
       "latestReportReason": "특별관계자 최철은의 장내매수에 따른 변동보고"
+    },
+    {
+      "corpCode": "00475985",
+      "corpName": "시너지이노베이션",
+      "stockCode": "048870",
+      "market": "코스닥",
+      "pefNetBuyShares": 0,
+      "pefNetBuyRatioPercent": 0.0,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "시너지파트너스"
+      ],
+      "latestReportDate": "2026-11-20",
+      "latestReportReason": "주식담보대출 연장"
+    },
+    {
+      "corpCode": "00233653",
+      "corpName": "한국토지신탁",
+      "stockCode": "034830",
+      "market": "코스피",
+      "pefNetBuyShares": 0,
+      "pefNetBuyRatioPercent": 0.0,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "엠케이인베스트먼트"
+      ],
+      "latestReportDate": "2026-11-13",
+      "latestReportReason": " 보고자 및 특별관계자의 \n보유주식등에 관한 계약 변경"
     }
   ]
 }
