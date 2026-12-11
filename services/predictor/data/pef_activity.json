@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:27:43.901580+00:00",
+  "generatedAt": "2026-12-11T21:10:53.656945+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -232,21 +232,6 @@
       "latestReportReason": "장내매수로 인한 보유지분 변동보고"
     },
     {
-      "corpCode": "01042650",
-      "corpName": "큐리언트",
-      "stockCode": "115180",
-      "market": "코스닥",
-      "pefNetBuyShares": 449922,
-      "pefNetBuyRatioPercent": 0.91,
-      "pefNetBuyValueKrw": 5669017200,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "유암코키스톤구조혁신기업재무안정사모투자"
-      ],
-      "latestReportDate": "2026-11-23",
-      "latestReportReason": "1. 보고자 및 특별관계자의 신주인수권증서 장외매도 계약 체결      및 특별관계자의 담보 대출 일부 상환에 따른 변경 보고\n2. 특별관계자의 장내거래에 따른 변동 보고"
-    },
-    {
       "corpCode": "00145437",
       "corpName": "아센디오",
       "stockCode": "012170",
@@ -277,6 +262,21 @@
       "latestReportReason": "특별관계자 최철은의 장내매수에 따른 변동보고"
     },
     {
+      "corpCode": "00233653",
+      "corpName": "한국토지신탁",
+      "stockCode": "034830",
+      "market": "코스피",
+      "pefNetBuyShares": 0,
+      "pefNetBuyRatioPercent": 0.0,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "엠케이인베스트먼트"
+      ],
+      "latestReportDate": "2026-12-11",
+      "latestReportReason": " 보고자의 보유주식등에 관한 계약 변경"
+    },
+    {
       "corpCode": "00475985",
       "corpName": "시너지이노베이션",
       "stockCode": "048870",
@@ -292,19 +292,19 @@
       "latestReportReason": "주식담보대출 연장"
     },
     {
-      "corpCode": "00233653",
-      "corpName": "한국토지신탁",
-      "stockCode": "034830",
-      "market": "코스피",
-      "pefNetBuyShares": 0,
-      "pefNetBuyRatioPercent": 0.0,
-      "pefNetBuyValueKrw": 0,
+      "corpCode": "00100601",
+      "corpName": "강원에너지",
+      "stockCode": "114190",
+      "market": "코스닥",
+      "pefNetBuyShares": -6000,
+      "pefNetBuyRatioPercent": -0.03,
+      "pefNetBuyValueKrw": -40260000,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
-        "엠케이인베스트먼트"
+        "평산파트너스"
       ],
-      "latestReportDate": "2026-11-13",
-      "latestReportReason": " 보고자 및 특별관계자의 \n보유주식등에 관한 계약 변경"
+      "latestReportDate": "2026-11-27",
+      "latestReportReason": "- 임원 퇴임 및 특별관계자 주식수 변동\n- 주식 담보대출 계약의 변경"
     }
   ]
 }
