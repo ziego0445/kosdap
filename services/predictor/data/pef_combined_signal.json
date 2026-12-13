@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:12:53.370486+00:00",
+  "generatedAt": "2026-12-13T02:39:55.539637+00:00",
   "tradeDate": "2026-12-11",
   "historyTradingDaysApprox": 250,
   "rows": [
@@ -40,25 +40,6 @@
       "volumeRatio": 1.08,
       "streakPriceChangePercent": 52.5,
       "pefBuySharePercent": 1.8
-    },
-    {
-      "ticker": "000640",
-      "corpName": "동아제약",
-      "market": "코스피",
-      "pefNetBuyValueKrw": 562847800,
-      "pefConsecutiveBuyDays": 18,
-      "pefStreakTotalValueKrw": 6955379800,
-      "pefRank": 13,
-      "institutionNetBuyValueKrw": -385940050,
-      "institutionConsecutiveBuyDays": 0,
-      "institutionStreakTotalValueKrw": 0,
-      "institutionRank": null,
-      "combinedScore": 18,
-      "sampleDays": 256,
-      "closePrice": 103500,
-      "volumeRatio": 1.2,
-      "streakPriceChangePercent": 16.9,
-      "pefBuySharePercent": 22.3
     },
     {
       "ticker": "267250",
@@ -327,25 +308,6 @@
       "pefBuySharePercent": 19.2
     },
     {
-      "ticker": "005440",
-      "corpName": "현대지에프홀딩스",
-      "market": "코스피",
-      "pefNetBuyValueKrw": 437425585,
-      "pefConsecutiveBuyDays": 1,
-      "pefStreakTotalValueKrw": 437425585,
-      "pefRank": 46,
-      "institutionNetBuyValueKrw": 1505756055,
-      "institutionConsecutiveBuyDays": 6,
-      "institutionStreakTotalValueKrw": 23265087935,
-      "institutionRank": 15,
-      "combinedScore": 7,
-      "sampleDays": 256,
-      "closePrice": 12380,
-      "volumeRatio": 1.17,
-      "streakPriceChangePercent": 15.5,
-      "pefBuySharePercent": 18.1
-    },
-    {
       "ticker": "092870",
       "corpName": "엑시콘",
       "market": "코스닥",
@@ -382,6 +344,44 @@
       "volumeRatio": 0.85,
       "streakPriceChangePercent": 2.8,
       "pefBuySharePercent": 8.3
+    },
+    {
+      "ticker": "471800",
+      "corpName": "에이엘로봇",
+      "market": "코스닥",
+      "pefNetBuyValueKrw": 2633244945,
+      "pefConsecutiveBuyDays": 4,
+      "pefStreakTotalValueKrw": 6263227335,
+      "pefRank": 2,
+      "institutionNetBuyValueKrw": 303432900,
+      "institutionConsecutiveBuyDays": 2,
+      "institutionStreakTotalValueKrw": 860293510,
+      "institutionRank": 6,
+      "combinedScore": 6,
+      "sampleDays": 18,
+      "closePrice": 18850,
+      "volumeRatio": 0.29,
+      "streakPriceChangePercent": 33.0,
+      "pefBuySharePercent": 5.7
+    },
+    {
+      "ticker": "003380",
+      "corpName": "하림지주",
+      "market": "코스닥",
+      "pefNetBuyValueKrw": 2024964195,
+      "pefConsecutiveBuyDays": 5,
+      "pefStreakTotalValueKrw": 5648990385,
+      "pefRank": 6,
+      "institutionNetBuyValueKrw": 1361658620,
+      "institutionConsecutiveBuyDays": 1,
+      "institutionStreakTotalValueKrw": 1361658620,
+      "institutionRank": 44,
+      "combinedScore": 6,
+      "sampleDays": 256,
+      "closePrice": 12710,
+      "volumeRatio": 1.12,
+      "streakPriceChangePercent": 13.7,
+      "pefBuySharePercent": 17.7
     }
   ]
 }

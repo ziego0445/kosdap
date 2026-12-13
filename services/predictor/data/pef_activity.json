@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:10:53.656945+00:00",
+  "generatedAt": "2026-12-13T02:37:51.216516+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -247,21 +247,6 @@
       "latestReportReason": "1. 특별관계자 추가\n2. 공동보유 계약"
     },
     {
-      "corpCode": "00152437",
-      "corpName": "케이프",
-      "stockCode": "064820",
-      "market": "코스닥",
-      "pefNetBuyShares": 1749,
-      "pefNetBuyRatioPercent": 0.05,
-      "pefNetBuyValueKrw": 10494000,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "템퍼스인베스트먼트"
-      ],
-      "latestReportDate": "2026-11-12",
-      "latestReportReason": "특별관계자 최철은의 장내매수에 따른 변동보고"
-    },
-    {
       "corpCode": "00233653",
       "corpName": "한국토지신탁",
       "stockCode": "034830",
@@ -305,6 +290,21 @@
       ],
       "latestReportDate": "2026-11-27",
       "latestReportReason": "- 임원 퇴임 및 특별관계자 주식수 변동\n- 주식 담보대출 계약의 변경"
+    },
+    {
+      "corpCode": "01114586",
+      "corpName": "셀레믹스",
+      "stockCode": "331920",
+      "market": "코스닥",
+      "pefNetBuyShares": 0,
+      "pefNetBuyRatioPercent": -0.85,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "알파벳파트너스"
+      ],
+      "latestReportDate": "2026-11-27",
+      "latestReportReason": "발행주식총수 증가에 따른 보유비율 변동"
     }
   ]
 }
