@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:49:36.209409+00:00",
+  "generatedAt": "2026-12-15T22:14:56.548363+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -125,6 +125,21 @@
       ],
       "latestReportDate": "2026-11-26",
       "latestReportReason": "전환사채 인수"
+    },
+    {
+      "corpCode": "01795859",
+      "corpName": "엔키화이트햇",
+      "stockCode": "0091L0",
+      "market": "코스닥",
+      "pefNetBuyShares": 837678,
+      "pefNetBuyRatioPercent": 7.9,
+      "pefNetBuyValueKrw": 61820636400,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "SV인베스트먼트"
+      ],
+      "latestReportDate": "2026-12-15",
+      "latestReportReason": "신규상장 및 매도"
     },
     {
       "corpCode": "00258102",
@@ -290,21 +305,6 @@
       ],
       "latestReportDate": "2026-11-27",
       "latestReportReason": "- 임원 퇴임 및 특별관계자 주식수 변동\n- 주식 담보대출 계약의 변경"
-    },
-    {
-      "corpCode": "01114586",
-      "corpName": "셀레믹스",
-      "stockCode": "331920",
-      "market": "코스닥",
-      "pefNetBuyShares": 0,
-      "pefNetBuyRatioPercent": -0.85,
-      "pefNetBuyValueKrw": 0,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "알파벳파트너스"
-      ],
-      "latestReportDate": "2026-11-27",
-      "latestReportReason": "발행주식총수 증가에 따른 보유비율 변동"
     }
   ]
 }
