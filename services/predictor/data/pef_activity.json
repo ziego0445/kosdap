@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:14:56.548363+00:00",
+  "generatedAt": "2026-12-16T19:44:36.108631+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -157,6 +157,21 @@
       "latestReportReason": "제3자배정 유상신주 취득외 지분변동"
     },
     {
+      "corpCode": "00137058",
+      "corpName": "신일제약",
+      "stockCode": "012790",
+      "market": "코스닥",
+      "pefNetBuyShares": 730280,
+      "pefNetBuyRatioPercent": 6.09,
+      "pefNetBuyValueKrw": 5104657200,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "더블유앤파트너스"
+      ],
+      "latestReportDate": "2026-12-16",
+      "latestReportReason": "5%이상 신규 취득으로 보고의무발생(2026.06.30) 및 이후 1%이상 변동을 함께보고"
+    },
+    {
       "corpCode": "01142075",
       "corpName": "핑거",
       "stockCode": "163730",
@@ -290,21 +305,6 @@
       ],
       "latestReportDate": "2026-11-20",
       "latestReportReason": "주식담보대출 연장"
-    },
-    {
-      "corpCode": "00100601",
-      "corpName": "강원에너지",
-      "stockCode": "114190",
-      "market": "코스닥",
-      "pefNetBuyShares": -6000,
-      "pefNetBuyRatioPercent": -0.03,
-      "pefNetBuyValueKrw": -40260000,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "평산파트너스"
-      ],
-      "latestReportDate": "2026-11-27",
-      "latestReportReason": "- 임원 퇴임 및 특별관계자 주식수 변동\n- 주식 담보대출 계약의 변경"
     }
   ]
 }
