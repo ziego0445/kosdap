@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:44:36.108631+00:00",
+  "generatedAt": "2026-12-17T19:04:29.619398+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -163,12 +163,12 @@
       "market": "코스닥",
       "pefNetBuyShares": 730280,
       "pefNetBuyRatioPercent": 6.09,
-      "pefNetBuyValueKrw": 5104657200,
+      "pefNetBuyValueKrw": 5111960000,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "더블유앤파트너스"
       ],
-      "latestReportDate": "2026-12-16",
+      "latestReportDate": "2026-12-17",
       "latestReportReason": "5%이상 신규 취득으로 보고의무발생(2026.06.30) 및 이후 1%이상 변동을 함께보고"
     },
     {
