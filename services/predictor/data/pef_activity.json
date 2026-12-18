@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:04:29.619398+00:00",
+  "generatedAt": "2026-12-18T18:36:33.325802+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -16,22 +16,6 @@
       ],
       "latestReportDate": "2026-12-04",
       "latestReportReason": "전환사채(CB)인수에 따른 신규 보고"
-    },
-    {
-      "corpCode": "01835829",
-      "corpName": "바로팜",
-      "stockCode": "0153R0",
-      "market": "코스닥",
-      "pefNetBuyShares": 2409014,
-      "pefNetBuyRatioPercent": 19.98,
-      "pefNetBuyValueKrw": 14930203720,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "미래에셋벤처투자",
-        "케이비인베스트먼트"
-      ],
-      "latestReportDate": "2026-12-09",
-      "latestReportReason": "특별관계자(미래에셋증권㈜)의 일반청약자 환매청구권 행사에 따른 장외매수로 보유비율 1% 이상 변동"
     },
     {
       "corpCode": "01797635",
@@ -161,15 +145,15 @@
       "corpName": "신일제약",
       "stockCode": "012790",
       "market": "코스닥",
-      "pefNetBuyShares": 730280,
-      "pefNetBuyRatioPercent": 6.09,
-      "pefNetBuyValueKrw": 5111960000,
+      "pefNetBuyShares": 754820,
+      "pefNetBuyRatioPercent": 6.3,
+      "pefNetBuyValueKrw": 5253547200,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "더블유앤파트너스"
       ],
-      "latestReportDate": "2026-12-17",
-      "latestReportReason": "5%이상 신규 취득으로 보고의무발생(2026.06.30) 및 이후 1%이상 변동을 함께보고"
+      "latestReportDate": "2026-12-18",
+      "latestReportReason": "주식 공동보유 약정에 따른 변동 및 변경 보고"
     },
     {
       "corpCode": "01142075",
@@ -232,6 +216,21 @@
       "latestReportReason": "장내매수에 따른 보유주식수 변동"
     },
     {
+      "corpCode": "01835829",
+      "corpName": "바로팜",
+      "stockCode": "0153R0",
+      "market": "코스닥",
+      "pefNetBuyShares": 178838,
+      "pefNetBuyRatioPercent": 1.44,
+      "pefNetBuyValueKrw": 969301960,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "미래에셋벤처투자"
+      ],
+      "latestReportDate": "2026-12-09",
+      "latestReportReason": "특별관계자(미래에셋증권㈜)의 일반청약자 환매청구권 행사에 따른 장외매수로 보유비율 1% 이상 변동"
+    },
+    {
       "corpCode": "00109824",
       "corpName": "대림통상",
       "stockCode": "006570",
@@ -262,6 +261,21 @@
       "latestReportReason": "장내매수로 인한 보유지분 변동보고"
     },
     {
+      "corpCode": "00397058",
+      "corpName": "엠게임",
+      "stockCode": "058630",
+      "market": "코스닥",
+      "pefNetBuyShares": 113985,
+      "pefNetBuyRatioPercent": 0.62,
+      "pefNetBuyValueKrw": 507803175,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "티쓰리파트너스"
+      ],
+      "latestReportDate": "2026-12-18",
+      "latestReportReason": "신규보고(5%이상 보유)"
+    },
+    {
       "corpCode": "00145437",
       "corpName": "아센디오",
       "stockCode": "012170",
@@ -290,21 +304,6 @@
       ],
       "latestReportDate": "2026-12-11",
       "latestReportReason": " 보고자의 보유주식등에 관한 계약 변경"
-    },
-    {
-      "corpCode": "00475985",
-      "corpName": "시너지이노베이션",
-      "stockCode": "048870",
-      "market": "코스닥",
-      "pefNetBuyShares": 0,
-      "pefNetBuyRatioPercent": 0.0,
-      "pefNetBuyValueKrw": 0,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "시너지파트너스"
-      ],
-      "latestReportDate": "2026-11-20",
-      "latestReportReason": "주식담보대출 연장"
     }
   ]
 }
