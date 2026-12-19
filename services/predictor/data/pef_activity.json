@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:45:08.138715+00:00",
+  "generatedAt": "2026-12-19T15:04:56.075564+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -24,8 +24,8 @@
       "market": "코스닥",
       "pefNetBuyShares": 2035918,
       "pefNetBuyRatioPercent": 16.87,
-      "pefNetBuyValueKrw": 0,
-      "pefNetBuyValueIsPartial": true,
+      "pefNetBuyValueKrw": 20872806340,
+      "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "심본투자파트너스",
         "심본투자파트너스 1호 투자조합",
@@ -48,22 +48,6 @@
       ],
       "latestReportDate": "2026-11-27",
       "latestReportReason": "전환사채권 취득 및 전환청구권 행사에 따른 변동보고"
-    },
-    {
-      "corpCode": "01863318",
-      "corpName": "넥스아이",
-      "stockCode": "493410",
-      "market": "코스닥",
-      "pefNetBuyShares": 5671672,
-      "pefNetBuyRatioPercent": 12.37,
-      "pefNetBuyValueKrw": 0,
-      "pefNetBuyValueIsPartial": true,
-      "pefReporters": [
-        "DSC인베스트먼트",
-        "TS인베스트먼트"
-      ],
-      "latestReportDate": "2026-11-20",
-      "latestReportReason": "신규 상장 및 장내 매도"
     },
     {
       "corpCode": "01705573",
@@ -156,21 +140,6 @@
       "latestReportReason": "주식 공동보유 약정에 따른 변동 및 변경 보고"
     },
     {
-      "corpCode": "01142075",
-      "corpName": "핑거",
-      "stockCode": "163730",
-      "market": "코스닥",
-      "pefNetBuyShares": 820142,
-      "pefNetBuyRatioPercent": 6.03,
-      "pefNetBuyValueKrw": 8578685320,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "헬리오스제10호엠앤에이사모투자"
-      ],
-      "latestReportDate": "2026-11-19",
-      "latestReportReason": "전환사채 인수에 따른 신규 보유"
-    },
-    {
       "corpCode": "01705740",
       "corpName": "엠비디",
       "stockCode": "498150",
@@ -184,6 +153,21 @@
       ],
       "latestReportDate": "2026-11-25",
       "latestReportReason": "코스닥시장 신규 상장"
+    },
+    {
+      "corpCode": "01863318",
+      "corpName": "넥스아이",
+      "stockCode": "493410",
+      "market": "코스닥",
+      "pefNetBuyShares": 1977635,
+      "pefNetBuyRatioPercent": 4.31,
+      "pefNetBuyValueKrw": 7406243075,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "TS인베스트먼트"
+      ],
+      "latestReportDate": "2026-11-20",
+      "latestReportReason": "신규 상장 및 장내 매도"
     },
     {
       "corpCode": "01137383",
@@ -304,6 +288,21 @@
       ],
       "latestReportDate": "2026-12-11",
       "latestReportReason": " 보고자의 보유주식등에 관한 계약 변경"
+    },
+    {
+      "corpCode": "00475985",
+      "corpName": "시너지이노베이션",
+      "stockCode": "048870",
+      "market": "코스닥",
+      "pefNetBuyShares": 0,
+      "pefNetBuyRatioPercent": 0.0,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "시너지파트너스"
+      ],
+      "latestReportDate": "2026-11-20",
+      "latestReportReason": "주식담보대출 연장"
     }
   ]
 }
