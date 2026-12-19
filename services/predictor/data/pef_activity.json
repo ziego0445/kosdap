@@ -24,8 +24,8 @@
       "market": "코스닥",
       "pefNetBuyShares": 2035918,
       "pefNetBuyRatioPercent": 16.87,
-      "pefNetBuyValueKrw": 20872806340,
-      "pefNetBuyValueIsPartial": false,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": true,
       "pefReporters": [
         "심본투자파트너스",
         "심본투자파트너스 1호 투자조합",
@@ -56,8 +56,8 @@
       "market": "코스닥",
       "pefNetBuyShares": 5671672,
       "pefNetBuyRatioPercent": 12.37,
-      "pefNetBuyValueKrw": 22385563110,
-      "pefNetBuyValueIsPartial": false,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": true,
       "pefReporters": [
         "DSC인베스트먼트",
         "TS인베스트먼트"
