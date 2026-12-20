@@ -184,6 +184,11 @@ def _find_latest_trading_date():
     today = dt.datetime.now(KST).date()
     for delta in range(0, 8):
         d = today - dt.timedelta(days=delta)
+        if d.weekday() >= 5:
+            # 주말은 조회할 필요가 없다 — pykrx가 빈 응답을 받으면 내부
+            # 로깅 버그(logging.info(args, kwargs))로 "--- Logging error ---"
+            # 트레이스백을 대량으로 찍어 로그를 오염시키므로 아예 건너뜀.
+            continue
         date_str = d.strftime("%Y%m%d")
         df = fetch_today_net_buy_by_ticker(date_str)
         if not df.empty:

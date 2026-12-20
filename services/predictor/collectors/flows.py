@@ -1,7 +1,8 @@
 """3차 신호: 외국인/기관 순매수, 공매도비율 — 하루 1회, 장마감 후 갱신.
 
-실측 결과 네이버페이 증권(finance.naver.com/item/frgn.naver)에서 종목별
-외국인/기관 순매매량(주식수)을 스크래핑으로 확인함 (2026-08-06).
+종목별 외국인/기관 순매매량(주식수)은 네이버 증권에서 가져온다 — 원래
+finance.naver.com/item/frgn.naver 스크래핑(2026-08-06)이었으나 페이지 개편으로
+m.stock.naver.com 모바일 JSON API로 교체(2026-12-20, 아래 NAVER_TREND_URL 참고).
 
 공매도비율은 KRX Open API(인증키 방식)엔 상품 자체가 없음을 실측 확인함
 (2026-08-07, data-dbg.krx.co.kr에 sto 카테고리는 401/공매도 카테고리는
@@ -21,11 +22,14 @@ import datetime as dt
 import logging
 
 import requests
-from bs4 import BeautifulSoup
 
 logger = logging.getLogger(__name__)
 
-NAVER_FRGN_URL = "https://finance.naver.com/item/frgn.naver"
+# 2026-12 네이버가 finance.naver.com/item/frgn.naver를 새 SPA(stock.naver.com)로
+# 리다이렉트하면서 HTML 표(table.type2)가 사라져 스크래핑이 IndexError로 깨졌다
+# (2026-12-19 실측). 같은 데이터(기관/외국인 순매매량, 외국인보유율)를 주는
+# 모바일 JSON API로 교체.
+NAVER_TREND_URL = "https://m.stock.naver.com/api/stock/{code}/trend"
 
 _SHORT_LOOKBACK_DAYS = 10  # 공매도 데이터는 보통 T-2 근처까지만 공개되므로 넉넉히 잡음
 
@@ -83,25 +87,26 @@ def collect_daily_flows(krx_code: str) -> dict[str, float | None]:
 
     try:
         resp = requests.get(
-            NAVER_FRGN_URL,
-            params={"code": krx_code},
+            NAVER_TREND_URL.format(code=krx_code),
             headers={"User-Agent": "Mozilla/5.0"},
             timeout=10,
         )
         resp.raise_for_status()
-        resp.encoding = "euc-kr"
-        soup = BeautifulSoup(resp.text, "html.parser")
-        table = soup.find_all("table", class_="type2")[1]
-        for tr in table.find_all("tr"):
-            cells = [td.get_text(strip=True) for td in tr.find_all("td")]
-            # [날짜, 종가, 전일비, 등락률, 거래량, 기관순매매량, 외국인순매매량, 외국인보유주수, 외국인보유율]
-            if len(cells) != 9:
+        rows = resp.json()
+        # 최신 거래일이 맨 앞. 각 row 예:
+        # {"bizdate": "20261218", "foreignerPureBuyQuant": "-388,332",
+        #  "foreignerHoldRatio": "45.61%", "organPureBuyQuant": "-315,112", ...}
+        for row in rows if isinstance(rows, list) else []:
+            institution = _parse_signed_int(str(row.get("organPureBuyQuant", "")))
+            foreign = _parse_signed_int(str(row.get("foreignerPureBuyQuant", "")))
+            if institution is None and foreign is None:
                 continue
+            hold_ratio = str(row.get("foreignerHoldRatio", ""))
             return {
-                "institution_net_shares": _parse_signed_int(cells[5]),
-                "foreign_net_shares": _parse_signed_int(cells[6]),
+                "institution_net_shares": institution,
+                "foreign_net_shares": foreign,
                 "foreign_holding_ratio_percent": (
-                    float(cells[8].replace("%", "")) if "%" in cells[8] else None
+                    float(hold_ratio.replace("%", "").replace(",", "")) if "%" in hold_ratio else None
                 ),
                 "short_selling_ratio": short_selling_ratio,
             }

@@ -43,6 +43,24 @@ def _run(*args: str) -> subprocess.CompletedProcess:
     )
 
 
+def _fetch_and_merge() -> bool:
+    """origin/master를 받아 `merge -X ours`로 합친다. 실패하면 merge를
+    되돌리고 False — 호출부는 이번 주기 동기화를 포기한다."""
+    fetch = _run("fetch", "origin", "master")
+    if fetch.returncode != 0:
+        logger.error("git fetch 실패 — 동기화 포기, 다음 주기에 재시도: %s", fetch.stderr.strip())
+        return False
+    merge = _run("merge", "-X", "ours", "--no-edit", "origin/master")
+    if merge.returncode != 0:
+        logger.error(
+            "git merge 실패 — merge 중단하고 동기화 포기, 다음 주기에 재시도: %s",
+            merge.stderr.strip(),
+        )
+        _run("merge", "--abort")
+        return False
+    return True
+
+
 def sync() -> None:
     """변경사항이 있으면 커밋하고, push 실패 시 merge -X ours 후 재시도한다.
     실패해도 예외를 올리지 않는다 — 다음 주기에 다시 시도하면 되니까 스케줄러
@@ -60,6 +78,12 @@ def sync() -> None:
             logger.warning("git commit 실패 — 다음 주기에 재시도: %s", commit.stderr.strip())
             return
 
+        # GitHub Actions가 거의 매번 먼저 커밋해두기 때문에 바로 push하면
+        # 첫 시도가 거의 항상 non-fast-forward로 거절됐다(하루 90회 넘게
+        # "git push 실패(시도 1/3)" 경고 — 2026-12-20 로그). push 전에 먼저
+        # 원격을 합쳐서 첫 시도에 성공하게 한다.
+        if not _fetch_and_merge():
+            return
         for attempt in range(1, _MAX_PUSH_ATTEMPTS + 1):
             push = _run("push")
             if push.returncode == 0:
@@ -69,17 +93,7 @@ def sync() -> None:
                 "git push 실패(시도 %d/%d) — fetch + merge -X ours 후 재시도: %s",
                 attempt, _MAX_PUSH_ATTEMPTS, push.stderr.strip(),
             )
-            fetch = _run("fetch", "origin", "master")
-            if fetch.returncode != 0:
-                logger.error("git fetch 실패 — 동기화 포기, 다음 주기에 재시도: %s", fetch.stderr.strip())
-                return
-            merge = _run("merge", "-X", "ours", "--no-edit", "origin/master")
-            if merge.returncode != 0:
-                logger.error(
-                    "git merge 실패 — merge 중단하고 동기화 포기, 다음 주기에 재시도: %s",
-                    merge.stderr.strip(),
-                )
-                _run("merge", "--abort")
+            if not _fetch_and_merge():
                 return
         logger.error("git push %d회 재시도 모두 실패 — 다음 주기에 다시 시도", _MAX_PUSH_ATTEMPTS)
     except Exception:

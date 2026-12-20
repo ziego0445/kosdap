@@ -14,7 +14,6 @@ from pathlib import Path
 import accuracy_log
 import db
 import last_real_price
-import pef_blog_post
 import pef_flow_tracker
 import pef_tracker
 import token_change_cache
@@ -47,31 +46,76 @@ logger = logging.getLogger(__name__)
 _DAILY_STATE_PATH = Path(__file__).resolve().parent / "data" / "flows_state.json"
 
 
-def _load_last_run_date(key: str) -> str | None:
+
+# 일일 작업이 실패했을 때의 재시도 정책. 예전엔 실패해도 "오늘 완료"로
+# 기록해서, 00:05에 KRX가 잠깐 점검 페이지(HTML)를 내려준 것만으로 그날
+# 사모 수급/공매도 수집이 통째로 빠졌다(2026-12-20 실측). 반대로 실패할
+# 때마다 5분 주기로 재시도하면 위에서 막으려던 KRX 과다 로그인이 다시
+# 생기므로, 간격을 두고 하루 몇 번까지만 재시도한다.
+_DAILY_RETRY_INTERVAL = dt.timedelta(hours=1)
+_DAILY_MAX_ATTEMPTS = 3
+
+
+def _load_daily_state() -> dict:
     try:
         if not _DAILY_STATE_PATH.exists():
-            return None
-        return json.loads(_DAILY_STATE_PATH.read_text(encoding="utf-8")).get(key)
+            return {}
+        return json.loads(_DAILY_STATE_PATH.read_text(encoding="utf-8"))
     except Exception:
         logger.exception("%s 읽기 실패 — 오늘 다시 수집함", _DAILY_STATE_PATH)
-        return None
+        return {}
 
 
-def _save_last_run_date(key: str, date_str: str) -> None:
+def _save_daily_state(state: dict) -> None:
     try:
         _DAILY_STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
-        existing = {}
-        if _DAILY_STATE_PATH.exists():
-            try:
-                existing = json.loads(_DAILY_STATE_PATH.read_text(encoding="utf-8"))
-            except Exception:
-                existing = {}
-        existing[key] = date_str
         _DAILY_STATE_PATH.write_text(
-            json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8"
+            json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8"
         )
     except Exception:
         logger.exception("%s 저장 실패", _DAILY_STATE_PATH)
+
+
+def _should_run_daily(key: str) -> bool:
+    """오늘 이미 성공했으면 False. 오늘 실패한 적이 있으면 재시도 간격과
+    하루 최대 시도 횟수를 지킬 때만 True."""
+    now = dt.datetime.now(KST)
+    today = now.date().isoformat()
+    state = _load_daily_state()
+    if state.get(key) == today:
+        return False
+    fail = state.get(f"{key}_failure") or {}
+    if fail.get("date") != today:
+        return True
+    if fail.get("count", 0) >= _DAILY_MAX_ATTEMPTS:
+        return False
+    try:
+        last_at = dt.datetime.fromisoformat(fail["at"])
+    except (KeyError, TypeError, ValueError):
+        return True
+    return now - last_at >= _DAILY_RETRY_INTERVAL
+
+
+def _finish_daily(key: str, ok: bool) -> None:
+    now = dt.datetime.now(KST)
+    today = now.date().isoformat()
+    state = _load_daily_state()
+    fail_key = f"{key}_failure"
+    if ok:
+        state[key] = today
+        state.pop(fail_key, None)
+    else:
+        fail = state.get(fail_key) or {}
+        count = fail.get("count", 0) + 1 if fail.get("date") == today else 1
+        state[fail_key] = {"date": today, "count": count, "at": now.isoformat(timespec="seconds")}
+        if count >= _DAILY_MAX_ATTEMPTS:
+            logger.error("%s: 오늘 %d회 모두 실패 — 내일 다시 시도", key, count)
+        else:
+            logger.warning(
+                "%s: 실패(%d/%d) — %s 뒤 재시도",
+                key, count, _DAILY_MAX_ATTEMPTS, _DAILY_RETRY_INTERVAL,
+            )
+    _save_daily_state(state)
 
 
 # Supabase를 아직 안 붙였을 때도 웹에서 실제 값을 볼 수 있도록, 계산 결과를
@@ -134,76 +178,63 @@ def _maybe_collect_flows() -> None:
     GitHub Actions에서 가드가 무력화되기 때문(2026-08-08 실측으로 발견:
     하루 144번 로그인되고 있었음).
     """
-    today = dt.datetime.now(KST).date().isoformat()  # KRX 거래일은 KST 기준
-    if today == _load_last_run_date("last_flows_date"):
+    if not _should_run_daily("last_flows_date"):  # KRX 거래일은 KST 기준
         return
+    ok = True
     for symbol, meta in SYMBOLS.items():
         flows = collect_daily_flows(meta["krx_code"])
         for metric, value in flows.items():
             if value is not None:
                 db.insert("raw_snapshots", {"source": f"flows:{symbol}:{metric}", "value": value})
         logger.info("%s: 수급 데이터 수집 — %s", symbol, flows)
-    _save_last_run_date("last_flows_date", today)
+        if flows["institution_net_shares"] is None or flows["short_selling_ratio"] is None:
+            ok = False
+    _finish_daily("last_flows_date", ok)
 
 
 def _maybe_collect_pef_activity() -> None:
     """PEF 지분공시(DART)도 하루 1회면 충분한 이벤트라 같은 가드를 쓴다
     (5%룰 공시는 실시간성이 필요 없고, DART 요청 수를 아낄 이유도 있음)."""
-    today = dt.datetime.now(KST).date().isoformat()
-    if today == _load_last_run_date("last_pef_date"):
+    if not _should_run_daily("last_pef_date"):
         return
+    ok = True
     try:
         pef_tracker.export_pef_activity()
     except Exception:
         logger.exception("PEF 활동 랭킹 수집 실패")
-    _save_last_run_date("last_pef_date", today)
+        ok = False
+    _finish_daily("last_pef_date", ok)
 
 
 def _maybe_collect_pef_flow_activity() -> None:
     """KRX 투자자별(사모) 수급 이례치도 장마감 후 하루 1회면 충분하다."""
-    today = dt.datetime.now(KST).date().isoformat()
-    if today == _load_last_run_date("last_pef_flow_date"):
+    if not _should_run_daily("last_pef_flow_date"):
         return
+    ok = False
     try:
         ok = pef_flow_tracker.export_pef_flow_activity()
         if not ok:
             db.log_admin_event("pef_flow", "error", "KRX 사모 수급 거래일 데이터를 못 받음")
     except Exception as exc:
+        logger.exception("사모 수급 수집 예외")
         db.log_admin_event("pef_flow", "error", f"사모 수급 수집 예외: {exc}")
-    _save_last_run_date("last_pef_flow_date", today)
+    _finish_daily("last_pef_flow_date", ok)
 
 
 def _maybe_collect_pef_combined_signal() -> None:
     """사모+기관 복합 수급 신호도 하루 1회. 별도 가드 키를 써서 위 단일
     신호 수집과 독립적으로 재시도할 수 있게 한다."""
-    today = dt.datetime.now(KST).date().isoformat()
-    if today == _load_last_run_date("last_pef_combined_date"):
+    if not _should_run_daily("last_pef_combined_date"):
         return
+    ok = False
     try:
         ok = pef_flow_tracker.export_combined_signal_activity()
         if not ok:
             db.log_admin_event("pef_combined", "error", "KRX 복합 수급 거래일 데이터를 못 받음")
     except Exception as exc:
+        logger.exception("복합 수급 수집 예외")
         db.log_admin_event("pef_combined", "error", f"복합 수급 수집 예외: {exc}")
-    _save_last_run_date("last_pef_combined_date", today)
-
-
-def _maybe_post_daily_blog() -> None:
-    """사모펀드 수급 분석 글(제목/본문/요약카드 이미지)을 하루 1회
-    준비해서 data/blog_post_draft.txt로 저장한다 (pef_blog_post.py 참고).
-    PEF 데이터 수집(위 3개 함수) 뒤에 불러야 오늘자 신선한 데이터로 써진다.
-
-    draft 파일만 남긴다 — 실제 업로드는 사람이 확인 후 Codex(ChatGPT CLI)
-    등을 통해 직접 한다 (2026-09-29, pef_blog_post.py의 publish_to_naver
-    자동 발행 코드는 남아있지만 run_daily_post()에서 호출 안 함)."""
-    today = dt.datetime.now(KST).date().isoformat()
-    if today == _load_last_run_date("last_blog_post_date"):
-        return
-    try:
-        pef_blog_post.run_daily_post()
-    except Exception:
-        logger.exception("사모펀드 블로그 글 준비 실패")
-    _save_last_run_date("last_blog_post_date", today)
+    _finish_daily("last_pef_combined_date", ok)
 
 
 def run_once() -> None:
@@ -215,7 +246,6 @@ def run_once() -> None:
     _maybe_collect_pef_activity()
     _maybe_collect_pef_flow_activity()
     _maybe_collect_pef_combined_signal()
-    _maybe_post_daily_blog()
 
     # market_hours.get_session()과 동일하게 KST 기준으로 판정 (실행 서버가
     # 다른 시간대여도 일관되게 나오도록 — 예전엔 로컬 시간대 기준이라 어긋날 수 있었음)
