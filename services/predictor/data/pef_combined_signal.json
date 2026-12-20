@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:45:41.673304+00:00",
+  "generatedAt": "2026-12-20T15:05:31.245775+00:00",
   "tradeDate": "2026-12-18",
   "historyTradingDaysApprox": 250,
   "rows": [
@@ -18,7 +18,7 @@
       "combinedScore": 18,
       "sampleDays": 256,
       "closePrice": 7310,
-      "volumeRatio": 3.57,
+      "volumeRatio": 2.43,
       "streakPriceChangePercent": 26.3,
       "pefBuySharePercent": 42.8
     },
@@ -37,8 +37,8 @@
       "combinedScore": 17,
       "sampleDays": 256,
       "closePrice": 116300,
-      "volumeRatio": 0.5,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.51,
+      "streakPriceChangePercent": -2.5,
       "pefBuySharePercent": 11.1
     },
     {
@@ -56,8 +56,8 @@
       "combinedScore": 17,
       "sampleDays": 256,
       "closePrice": 102200,
-      "volumeRatio": 1.2,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.16,
+      "streakPriceChangePercent": 4.8,
       "pefBuySharePercent": 3.9
     },
     {
@@ -75,7 +75,7 @@
       "combinedScore": 17,
       "sampleDays": 256,
       "closePrice": 531000,
-      "volumeRatio": 1.07,
+      "volumeRatio": 1.38,
       "streakPriceChangePercent": 23.9,
       "pefBuySharePercent": 0.9
     },
@@ -94,8 +94,8 @@
       "combinedScore": 14,
       "sampleDays": 256,
       "closePrice": 102100,
-      "volumeRatio": 1.43,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.31,
+      "streakPriceChangePercent": 9.3,
       "pefBuySharePercent": 0.5
     },
     {
@@ -113,8 +113,8 @@
       "combinedScore": 13,
       "sampleDays": 256,
       "closePrice": 264500,
-      "volumeRatio": 1.01,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.93,
+      "streakPriceChangePercent": -2.2,
       "pefBuySharePercent": 1.4
     },
     {
@@ -132,8 +132,8 @@
       "combinedScore": 12,
       "sampleDays": 256,
       "closePrice": 26000,
-      "volumeRatio": 2.25,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.49,
+      "streakPriceChangePercent": 18.2,
       "pefBuySharePercent": 6.9
     },
     {
@@ -151,8 +151,8 @@
       "combinedScore": 12,
       "sampleDays": 256,
       "closePrice": 81200,
-      "volumeRatio": 0.41,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.32,
+      "streakPriceChangePercent": 20.1,
       "pefBuySharePercent": 3.3
     },
     {
@@ -170,8 +170,8 @@
       "combinedScore": 11,
       "sampleDays": 256,
       "closePrice": 49950,
-      "volumeRatio": 7.0,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 5.13,
+      "streakPriceChangePercent": -1.7,
       "pefBuySharePercent": 0.5
     },
     {
@@ -189,8 +189,8 @@
       "combinedScore": 11,
       "sampleDays": 256,
       "closePrice": 24750,
-      "volumeRatio": 60.57,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 34.26,
+      "streakPriceChangePercent": 48.8,
       "pefBuySharePercent": 2.9
     },
     {
@@ -208,8 +208,8 @@
       "combinedScore": 11,
       "sampleDays": 256,
       "closePrice": 977000,
-      "volumeRatio": 0.85,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.72,
+      "streakPriceChangePercent": -1.7,
       "pefBuySharePercent": 2.8
     },
     {
@@ -227,8 +227,8 @@
       "combinedScore": 11,
       "sampleDays": 256,
       "closePrice": 6750,
-      "volumeRatio": 0.44,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.78,
+      "streakPriceChangePercent": -10.2,
       "pefBuySharePercent": 5.0
     },
     {
@@ -246,8 +246,8 @@
       "combinedScore": 10,
       "sampleDays": 256,
       "closePrice": 412000,
-      "volumeRatio": 3.69,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 2.33,
+      "streakPriceChangePercent": 19.4,
       "pefBuySharePercent": 5.3
     },
     {
@@ -265,8 +265,8 @@
       "combinedScore": 10,
       "sampleDays": 256,
       "closePrice": 295500,
-      "volumeRatio": 1.03,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.05,
+      "streakPriceChangePercent": 2.4,
       "pefBuySharePercent": 1.7
     },
     {
@@ -284,8 +284,8 @@
       "combinedScore": 10,
       "sampleDays": 256,
       "closePrice": 82600,
-      "volumeRatio": 1.03,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.89,
+      "streakPriceChangePercent": -7.0,
       "pefBuySharePercent": 1.3
     },
     {
@@ -303,8 +303,8 @@
       "combinedScore": 10,
       "sampleDays": 256,
       "closePrice": 77200,
-      "volumeRatio": 0.93,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.66,
+      "streakPriceChangePercent": -4.0,
       "pefBuySharePercent": 1.2
     },
     {
@@ -322,8 +322,8 @@
       "combinedScore": 10,
       "sampleDays": 117,
       "closePrice": 14500,
-      "volumeRatio": 0.77,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.5,
+      "streakPriceChangePercent": 62.4,
       "pefBuySharePercent": 0.9
     },
     {
@@ -341,8 +341,8 @@
       "combinedScore": 10,
       "sampleDays": 256,
       "closePrice": 115900,
-      "volumeRatio": 1.33,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.36,
+      "streakPriceChangePercent": 1.8,
       "pefBuySharePercent": 0.4
     },
     {
@@ -360,8 +360,8 @@
       "combinedScore": 9,
       "sampleDays": 256,
       "closePrice": 14260,
-      "volumeRatio": 0.36,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.58,
+      "streakPriceChangePercent": 16.2,
       "pefBuySharePercent": 20.8
     },
     {
@@ -379,8 +379,8 @@
       "combinedScore": 9,
       "sampleDays": 256,
       "closePrice": 11850,
-      "volumeRatio": 1.07,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.66,
+      "streakPriceChangePercent": -10.0,
       "pefBuySharePercent": 8.2
     }
   ]

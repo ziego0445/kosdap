@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:45:23.166920+00:00",
+  "generatedAt": "2026-12-20T15:05:10.806060+00:00",
   "tradeDate": "2026-12-18",
   "historyTradingDaysApprox": 250,
   "rows": [
@@ -15,8 +15,8 @@
       "marketCapKrw": 85811042250,
       "netBuyPercentOfCap": 0.236,
       "closePrice": 6750,
-      "volumeRatio": 0.44,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.78,
+      "streakPriceChangePercent": -10.2,
       "pefBuySharePercent": 5.0
     },
     {
@@ -31,8 +31,8 @@
       "marketCapKrw": 2546793033400,
       "netBuyPercentOfCap": 0.011,
       "closePrice": 102200,
-      "volumeRatio": 1.2,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.16,
+      "streakPriceChangePercent": 4.8,
       "pefBuySharePercent": 3.9
     },
     {
@@ -47,8 +47,8 @@
       "marketCapKrw": 8787343260600,
       "netBuyPercentOfCap": 0.006,
       "closePrice": 49950,
-      "volumeRatio": 7.0,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 5.13,
+      "streakPriceChangePercent": -1.7,
       "pefBuySharePercent": 0.5
     },
     {
@@ -63,8 +63,8 @@
       "marketCapKrw": 947925000000,
       "netBuyPercentOfCap": 0.029,
       "closePrice": 24750,
-      "volumeRatio": 60.57,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 34.26,
+      "streakPriceChangePercent": 48.8,
       "pefBuySharePercent": 2.9
     },
     {
@@ -79,8 +79,8 @@
       "marketCapKrw": 1242084000000,
       "netBuyPercentOfCap": 0.045,
       "closePrice": 116300,
-      "volumeRatio": 0.5,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.51,
+      "streakPriceChangePercent": -2.5,
       "pefBuySharePercent": 11.1
     },
     {
@@ -95,8 +95,8 @@
       "marketCapKrw": 47920520185500,
       "netBuyPercentOfCap": 0.003,
       "closePrice": 295500,
-      "volumeRatio": 1.03,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.05,
+      "streakPriceChangePercent": 2.4,
       "pefBuySharePercent": 1.7
     },
     {
@@ -111,8 +111,8 @@
       "marketCapKrw": 52900000000000,
       "netBuyPercentOfCap": 0.001,
       "closePrice": 264500,
-      "volumeRatio": 1.01,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.93,
+      "streakPriceChangePercent": -2.2,
       "pefBuySharePercent": 1.4
     },
     {
@@ -127,8 +127,8 @@
       "marketCapKrw": 16239909882000,
       "netBuyPercentOfCap": 0.046,
       "closePrice": 53000,
-      "volumeRatio": 1.12,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.48,
+      "streakPriceChangePercent": 3.3,
       "pefBuySharePercent": 12.4
     },
     {
@@ -143,8 +143,8 @@
       "marketCapKrw": 521608854000,
       "netBuyPercentOfCap": 0.168,
       "closePrice": 26000,
-      "volumeRatio": 2.25,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.49,
+      "streakPriceChangePercent": 18.2,
       "pefBuySharePercent": 6.9
     },
     {
@@ -159,8 +159,8 @@
       "marketCapKrw": 356238139600,
       "netBuyPercentOfCap": 0.141,
       "closePrice": 35300,
-      "volumeRatio": 10.12,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.81,
+      "streakPriceChangePercent": 50.9,
       "pefBuySharePercent": 5.9
     },
     {
@@ -175,8 +175,8 @@
       "marketCapKrw": 2158100308000,
       "netBuyPercentOfCap": 0.024,
       "closePrice": 81200,
-      "volumeRatio": 0.41,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.32,
+      "streakPriceChangePercent": 20.1,
       "pefBuySharePercent": 3.3
     },
     {
@@ -191,8 +191,8 @@
       "marketCapKrw": 261021626880,
       "netBuyPercentOfCap": 0.078,
       "closePrice": 17920,
-      "volumeRatio": 0.2,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.96,
+      "streakPriceChangePercent": 60.0,
       "pefBuySharePercent": 1.2
     },
     {
@@ -207,8 +207,8 @@
       "marketCapKrw": 632514982940,
       "netBuyPercentOfCap": 0.077,
       "closePrice": 18430,
-      "volumeRatio": 1.28,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.96,
+      "streakPriceChangePercent": 36.6,
       "pefBuySharePercent": 2.6
     },
     {
@@ -223,8 +223,8 @@
       "marketCapKrw": 1035990898800,
       "netBuyPercentOfCap": 0.039,
       "closePrice": 94600,
-      "volumeRatio": 1.4,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.95,
+      "streakPriceChangePercent": 10.3,
       "pefBuySharePercent": 4.6
     },
     {
@@ -239,8 +239,8 @@
       "marketCapKrw": 20392890713000,
       "netBuyPercentOfCap": 0.001,
       "closePrice": 977000,
-      "volumeRatio": 0.85,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.72,
+      "streakPriceChangePercent": 1.8,
       "pefBuySharePercent": 2.8
     },
     {
@@ -255,8 +255,8 @@
       "marketCapKrw": 3725348525000,
       "netBuyPercentOfCap": 0.173,
       "closePrice": 43700,
-      "volumeRatio": 1.46,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.29,
+      "streakPriceChangePercent": 19.7,
       "pefBuySharePercent": 24.2
     },
     {
@@ -271,8 +271,8 @@
       "marketCapKrw": 376856428500,
       "netBuyPercentOfCap": 0.252,
       "closePrice": 12150,
-      "volumeRatio": 1.0,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.17,
+      "streakPriceChangePercent": 18.8,
       "pefBuySharePercent": 22.0
     },
     {
@@ -287,8 +287,8 @@
       "marketCapKrw": 1477994873000,
       "netBuyPercentOfCap": 0.113,
       "closePrice": 19850,
-      "volumeRatio": 0.8,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 1.18,
+      "streakPriceChangePercent": 18.7,
       "pefBuySharePercent": 6.1
     },
     {
@@ -303,8 +303,8 @@
       "marketCapKrw": 744157204400,
       "netBuyPercentOfCap": 0.134,
       "closePrice": 34900,
-      "volumeRatio": 7.55,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.94,
+      "streakPriceChangePercent": 22.5,
       "pefBuySharePercent": 4.8
     },
     {
@@ -319,8 +319,8 @@
       "marketCapKrw": 130875965595,
       "netBuyPercentOfCap": 0.197,
       "closePrice": 2655,
-      "volumeRatio": 1.63,
-      "streakPriceChangePercent": null,
+      "volumeRatio": 0.97,
+      "streakPriceChangePercent": 15.4,
       "pefBuySharePercent": 10.8
     }
   ]
