@@ -2740,5 +2740,29 @@
     "spannedWeekend": true,
     "predicted_at": "2026-11-27T23:26:05.819576+00:00",
     "recorded_at": "2026-12-19T02:45:43.449416+00:00"
+  },
+  {
+    "symbol": "SAMSUNG",
+    "date": "2026-12-21",
+    "predicted_price": 178107,
+    "actual_price": 186100.0,
+    "error_percent": -4.3,
+    "predicted_change_percent": 0.0,
+    "actual_change_percent": 4.49,
+    "spannedWeekend": true,
+    "predicted_at": "2026-12-20T23:59:13.018088+00:00",
+    "recorded_at": "2026-12-21T06:30:08.757828+00:00"
+  },
+  {
+    "symbol": "SKHYNIX",
+    "date": "2026-12-21",
+    "predicted_price": 1192953,
+    "actual_price": 1245000.0,
+    "error_percent": -4.18,
+    "predicted_change_percent": -2.62,
+    "actual_change_percent": 1.63,
+    "spannedWeekend": true,
+    "predicted_at": "2026-12-20T23:59:13.677220+00:00",
+    "recorded_at": "2026-12-21T06:30:08.902903+00:00"
   }
 ]
