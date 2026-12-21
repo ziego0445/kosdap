@@ -2,15 +2,15 @@
   "SAMSUNG": {
     "based_on_date": "2026-12-18",
     "based_on_price": 178100.0,
-    "predicted_price": 177562,
-    "change_percent": -0.3,
-    "predicted_at": "2026-12-21T18:59:13.355401+00:00"
+    "predicted_price": 177593,
+    "change_percent": -0.28,
+    "predicted_at": "2026-12-21T18:59:58.236498+00:00"
   },
   "SKHYNIX": {
     "based_on_date": "2026-12-18",
     "based_on_price": 1225000.0,
-    "predicted_price": 1199116,
-    "change_percent": -2.11,
-    "predicted_at": "2026-12-21T18:59:13.993663+00:00"
+    "predicted_price": 1199313,
+    "change_percent": -2.1,
+    "predicted_at": "2026-12-21T18:59:58.478017+00:00"
   }
 }
