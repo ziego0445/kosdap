@@ -4,13 +4,13 @@
     "based_on_price": 185600.0,
     "predicted_price": 183742,
     "change_percent": -1.0,
-    "predicted_at": "2026-12-21T09:59:13.082392+00:00"
+    "predicted_at": "2026-12-21T09:59:55.695023+00:00"
   },
   "SKHYNIX": {
     "based_on_date": "2026-12-21",
     "based_on_price": 1247000.0,
-    "predicted_price": 1205261,
+    "predicted_price": 1205266,
     "change_percent": -3.35,
-    "predicted_at": "2026-12-21T09:59:13.783188+00:00"
+    "predicted_at": "2026-12-21T09:59:55.867366+00:00"
   }
 }
