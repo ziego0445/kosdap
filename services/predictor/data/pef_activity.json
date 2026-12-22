@@ -69,8 +69,8 @@
       "market": "코스닥",
       "pefNetBuyShares": 1350238,
       "pefNetBuyRatioPercent": 11.19,
-      "pefNetBuyValueKrw": 13542887140,
-      "pefNetBuyValueIsPartial": false,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": true,
       "pefReporters": [
         "우리벤처파트너스"
       ],
