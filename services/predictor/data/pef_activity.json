@@ -1,7 +1,22 @@
 {
-  "generatedAt": "2026-12-21T15:05:03.391289+00:00",
+  "generatedAt": "2026-12-22T15:01:28.499686+00:00",
   "lookbackDays": 30,
   "rows": [
+    {
+      "corpCode": "00130587",
+      "corpName": "서울전자통신",
+      "stockCode": "027040",
+      "market": "코스닥",
+      "pefNetBuyShares": 7638448,
+      "pefNetBuyRatioPercent": 35.44,
+      "pefNetBuyValueKrw": 21425846640,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "글래머러스인터내셔널인베스트먼트리미티드"
+      ],
+      "latestReportDate": "2026-12-22",
+      "latestReportReason": "유상신주 취득으로 인한 최대주주 변경에 따른 신규 보고"
+    },
     {
       "corpCode": "00105156",
       "corpName": "극동유화",
@@ -39,7 +54,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 6976744,
       "pefNetBuyRatioPercent": 12.93,
-      "pefNetBuyValueKrw": 22255813360,
+      "pefNetBuyValueKrw": 22674418000,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "디에스투자파트너스"
@@ -54,8 +69,8 @@
       "market": "코스닥",
       "pefNetBuyShares": 1350238,
       "pefNetBuyRatioPercent": 11.19,
-      "pefNetBuyValueKrw": 13542887140,
-      "pefNetBuyValueIsPartial": false,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": true,
       "pefReporters": [
         "우리벤처파트너스"
       ],
@@ -114,7 +129,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 1860260,
       "pefNetBuyRatioPercent": 7.98,
-      "pefNetBuyValueKrw": 33875334600,
+      "pefNetBuyValueKrw": 33019615000,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "알파에이아이그로스사모투자"
@@ -286,21 +301,6 @@
       ],
       "latestReportDate": "2026-12-03",
       "latestReportReason": "1. 특별관계자 추가\n2. 공동보유 계약"
-    },
-    {
-      "corpCode": "00233653",
-      "corpName": "한국토지신탁",
-      "stockCode": "034830",
-      "market": "코스피",
-      "pefNetBuyShares": 0,
-      "pefNetBuyRatioPercent": 0.0,
-      "pefNetBuyValueKrw": 0,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "엠케이인베스트먼트"
-      ],
-      "latestReportDate": "2026-12-11",
-      "latestReportReason": " 보고자의 보유주식등에 관한 계약 변경"
     }
   ]
 }
