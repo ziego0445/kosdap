@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:05:08.151680+00:00",
+  "generatedAt": "2026-12-23T15:05:11.476771+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -9,7 +9,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 7638448,
       "pefNetBuyRatioPercent": 35.44,
-      "pefNetBuyValueKrw": 21425846640,
+      "pefNetBuyValueKrw": 20203694960,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "글래머러스인터내셔널인베스트먼트리미티드"
@@ -69,8 +69,8 @@
       "market": "코스닥",
       "pefNetBuyShares": 1350238,
       "pefNetBuyRatioPercent": 11.19,
-      "pefNetBuyValueKrw": 0,
-      "pefNetBuyValueIsPartial": true,
+      "pefNetBuyValueKrw": 13542887140,
+      "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "우리벤처파트너스"
       ],
@@ -168,6 +168,21 @@
       "latestReportReason": "제3자배정 유상신주 취득외 지분변동"
     },
     {
+      "corpCode": "01135039",
+      "corpName": "데스틴파워",
+      "stockCode": "273940",
+      "market": "코스닥",
+      "pefNetBuyShares": 940280,
+      "pefNetBuyRatioPercent": 6.54,
+      "pefNetBuyValueKrw": 8152227600,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "HB인베스트먼트"
+      ],
+      "latestReportDate": "2026-12-23",
+      "latestReportReason": "코스닥신규상장 및 장내매도에 따른 신규보고"
+    },
+    {
       "corpCode": "00137058",
       "corpName": "신일제약",
       "stockCode": "012790",
@@ -228,6 +243,21 @@
       "latestReportReason": "특별관계자 변동, 장내 매수, 주식매매계약 체결 및 주식매매거래 종결(장외 매수), 근질권설정계약 체결"
     },
     {
+      "corpCode": "01706509",
+      "corpName": "다비오",
+      "stockCode": "0012G0",
+      "market": "코스닥",
+      "pefNetBuyShares": 320450,
+      "pefNetBuyRatioPercent": 3.81,
+      "pefNetBuyValueKrw": 5393173500,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "아이비케이캐피탈"
+      ],
+      "latestReportDate": "2026-12-23",
+      "latestReportReason": "코스닥 상장으로 인한 신규 보고 및 장내매도"
+    },
+    {
       "corpCode": "00684802",
       "corpName": "에이플러스에셋",
       "stockCode": "244920",
@@ -243,6 +273,21 @@
       "latestReportReason": "장내매수에 따른 보유주식수 변동"
     },
     {
+      "corpCode": "00360036",
+      "corpName": "백금T&A",
+      "stockCode": "046310",
+      "market": "코스닥",
+      "pefNetBuyShares": 251437,
+      "pefNetBuyRatioPercent": 1.53,
+      "pefNetBuyValueKrw": 778197515,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "차파트너스자산운용"
+      ],
+      "latestReportDate": "2026-12-23",
+      "latestReportReason": "장내매매에 따른 보유주식 수 변동"
+    },
+    {
       "corpCode": "01835829",
       "corpName": "바로팜",
       "stockCode": "0153R0",
@@ -256,51 +301,6 @@
       ],
       "latestReportDate": "2026-12-09",
       "latestReportReason": "특별관계자(미래에셋증권㈜)의 일반청약자 환매청구권 행사에 따른 장외매수로 보유비율 1% 이상 변동"
-    },
-    {
-      "corpCode": "00109824",
-      "corpName": "대림통상",
-      "stockCode": "006570",
-      "market": "코스피",
-      "pefNetBuyShares": 181733,
-      "pefNetBuyRatioPercent": 1.2,
-      "pefNetBuyValueKrw": 337199885,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "디앤디파트너스"
-      ],
-      "latestReportDate": "2026-12-01",
-      "latestReportReason": "장내매수"
-    },
-    {
-      "corpCode": "00397058",
-      "corpName": "엠게임",
-      "stockCode": "058630",
-      "market": "코스닥",
-      "pefNetBuyShares": 113985,
-      "pefNetBuyRatioPercent": 0.62,
-      "pefNetBuyValueKrw": 524331000,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "티쓰리파트너스"
-      ],
-      "latestReportDate": "2026-12-18",
-      "latestReportReason": "신규보고(5%이상 보유)"
-    },
-    {
-      "corpCode": "00145437",
-      "corpName": "아센디오",
-      "stockCode": "012170",
-      "market": "코스피",
-      "pefNetBuyShares": 5750,
-      "pefNetBuyRatioPercent": 0.06,
-      "pefNetBuyValueKrw": 20240000,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "에스투인베스트먼트01"
-      ],
-      "latestReportDate": "2026-12-03",
-      "latestReportReason": "1. 특별관계자 추가\n2. 공동보유 계약"
     }
   ]
 }
