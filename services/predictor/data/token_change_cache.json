@@ -1,10 +1,10 @@
 {
   "SAMSUNG": {
-    "token_change_percent": 1.7423957942170432,
-    "updated_at": "2026-12-23T17:14:14.129595+00:00"
+    "token_change_percent": 1.892602328201263,
+    "updated_at": "2026-12-23T17:29:14.275749+00:00"
   },
   "SKHYNIX": {
-    "token_change_percent": -0.024945856153112404,
-    "updated_at": "2026-12-23T17:14:14.786263+00:00"
+    "token_change_percent": 0.15421074712839333,
+    "updated_at": "2026-12-23T17:29:14.959021+00:00"
   }
 }
