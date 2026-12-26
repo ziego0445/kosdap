@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:05:10.729137+00:00",
+  "generatedAt": "2026-12-26T15:05:18.038821+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -106,21 +106,6 @@
       ],
       "latestReportDate": "2026-11-27",
       "latestReportReason": "코스닥 상장에 따른 신 규보고 및 장내 매도에 따른 변동"
-    },
-    {
-      "corpCode": "00528791",
-      "corpName": "제일엠앤에스",
-      "stockCode": "412540",
-      "market": "코스닥",
-      "pefNetBuyShares": 4000000,
-      "pefNetBuyRatioPercent": 9.35,
-      "pefNetBuyValueKrw": 15740000000,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "우리벤처-에버베스트기업재무안정사모투자"
-      ],
-      "latestReportDate": "2026-11-26",
-      "latestReportReason": "전환사채 인수"
     },
     {
       "corpCode": "01138595",
@@ -301,6 +286,21 @@
       ],
       "latestReportDate": "2026-12-23",
       "latestReportReason": "장내매매에 따른 보유주식 수 변동"
+    },
+    {
+      "corpCode": "01835829",
+      "corpName": "바로팜",
+      "stockCode": "0153R0",
+      "market": "코스닥",
+      "pefNetBuyShares": 178838,
+      "pefNetBuyRatioPercent": 1.44,
+      "pefNetBuyValueKrw": 969301960,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "미래에셋벤처투자"
+      ],
+      "latestReportDate": "2026-12-09",
+      "latestReportReason": "특별관계자(미래에셋증권㈜)의 일반청약자 환매청구권 행사에 따른 장외매수로 보유비율 1% 이상 변동"
     }
   ]
 }
