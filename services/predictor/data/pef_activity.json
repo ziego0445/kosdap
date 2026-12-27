@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:05:18.038821+00:00",
+  "generatedAt": "2026-12-27T15:05:30.446509+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -31,21 +31,6 @@
       ],
       "latestReportDate": "2026-12-04",
       "latestReportReason": "전환사채(CB)인수에 따른 신규 보고"
-    },
-    {
-      "corpCode": "00608802",
-      "corpName": "텔콘RF제약",
-      "stockCode": "200230",
-      "market": "코스닥",
-      "pefNetBuyShares": 3576607,
-      "pefNetBuyRatioPercent": 16.18,
-      "pefNetBuyValueKrw": 5837022624,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "에버코어인베스트먼트홀딩스"
-      ],
-      "latestReportDate": "2026-11-27",
-      "latestReportReason": "전환사채권 취득 및 전환청구권 행사에 따른 변동보고"
     },
     {
       "corpCode": "00526872",
@@ -91,21 +76,6 @@
       ],
       "latestReportDate": "2026-12-07",
       "latestReportReason": "신규 상장"
-    },
-    {
-      "corpCode": "01025617",
-      "corpName": "하나에어로",
-      "stockCode": "271160",
-      "market": "코스닥",
-      "pefNetBuyShares": 1668703,
-      "pefNetBuyRatioPercent": 9.41,
-      "pefNetBuyValueKrw": 9127805410,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "티앤케이나우에어로디펜스사모투자"
-      ],
-      "latestReportDate": "2026-11-27",
-      "latestReportReason": "코스닥 상장에 따른 신 규보고 및 장내 매도에 따른 변동"
     },
     {
       "corpCode": "01138595",
@@ -301,6 +271,36 @@
       ],
       "latestReportDate": "2026-12-09",
       "latestReportReason": "특별관계자(미래에셋증권㈜)의 일반청약자 환매청구권 행사에 따른 장외매수로 보유비율 1% 이상 변동"
+    },
+    {
+      "corpCode": "00397058",
+      "corpName": "엠게임",
+      "stockCode": "058630",
+      "market": "코스닥",
+      "pefNetBuyShares": 113985,
+      "pefNetBuyRatioPercent": 0.62,
+      "pefNetBuyValueKrw": 524331000,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "티쓰리파트너스"
+      ],
+      "latestReportDate": "2026-12-18",
+      "latestReportReason": "신규보고(5%이상 보유)"
+    },
+    {
+      "corpCode": "00109824",
+      "corpName": "대림통상",
+      "stockCode": "006570",
+      "market": "코스피",
+      "pefNetBuyShares": 74214,
+      "pefNetBuyRatioPercent": 0.49,
+      "pefNetBuyValueKrw": 150654420,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "디앤디파트너스"
+      ],
+      "latestReportDate": "2026-12-01",
+      "latestReportReason": "장내매수"
     }
   ]
 }
