@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:05:30.446509+00:00",
+  "generatedAt": "2026-12-28T15:05:26.842380+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -31,6 +31,22 @@
       ],
       "latestReportDate": "2026-12-04",
       "latestReportReason": "전환사채(CB)인수에 따른 신규 보고"
+    },
+    {
+      "corpCode": "01706509",
+      "corpName": "다비오",
+      "stockCode": "0012G0",
+      "market": "코스닥",
+      "pefNetBuyShares": 1204195,
+      "pefNetBuyRatioPercent": 14.33,
+      "pefNetBuyValueKrw": 17576786200,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "아이비케이캐피탈",
+        "오픈워터인베스트먼트"
+      ],
+      "latestReportDate": "2026-12-28",
+      "latestReportReason": "코스닥 상장으로 인한 신규보고 및 장내매도"
     },
     {
       "corpCode": "00526872",
@@ -211,21 +227,6 @@
       ],
       "latestReportDate": "2026-11-30",
       "latestReportReason": "특별관계자 변동, 장내 매수, 주식매매계약 체결 및 주식매매거래 종결(장외 매수), 근질권설정계약 체결"
-    },
-    {
-      "corpCode": "01706509",
-      "corpName": "다비오",
-      "stockCode": "0012G0",
-      "market": "코스닥",
-      "pefNetBuyShares": 320450,
-      "pefNetBuyRatioPercent": 3.81,
-      "pefNetBuyValueKrw": 5681578500,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "아이비케이캐피탈"
-      ],
-      "latestReportDate": "2026-12-23",
-      "latestReportReason": "코스닥 상장으로 인한 신규 보고 및 장내매도"
     },
     {
       "corpCode": "00684802",
