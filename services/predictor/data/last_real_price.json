@@ -1,14 +1,14 @@
 {
   "SAMSUNG": {
-    "price": 179100.0,
+    "price": 178900.0,
     "session": "post_market",
     "trade_date": "2026-12-28",
-    "captured_at": "2026-12-28T07:54:35.826572+00:00"
+    "captured_at": "2026-12-28T08:09:24.501701+00:00"
   },
   "SKHYNIX": {
-    "price": 1122000.0,
+    "price": 1124000.0,
     "session": "post_market",
     "trade_date": "2026-12-28",
-    "captured_at": "2026-12-28T07:54:36.816765+00:00"
+    "captured_at": "2026-12-28T08:09:25.368517+00:00"
   }
 }
