@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:05:26.842380+00:00",
+  "generatedAt": "2026-12-29T15:05:15.125607+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -39,7 +39,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 1204195,
       "pefNetBuyRatioPercent": 14.33,
-      "pefNetBuyValueKrw": 17576786200,
+      "pefNetBuyValueKrw": 18716817250,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "아이비케이캐피탈",
@@ -62,6 +62,22 @@
       ],
       "latestReportDate": "2026-12-21",
       "latestReportReason": "전환사채(CB) 인수"
+    },
+    {
+      "corpCode": "01135039",
+      "corpName": "데스틴파워",
+      "stockCode": "273940",
+      "market": "코스닥",
+      "pefNetBuyShares": 1799162,
+      "pefNetBuyRatioPercent": 12.52,
+      "pefNetBuyValueKrw": 15682994780,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "HB인베스트먼트",
+        "메디치인베스트먼트"
+      ],
+      "latestReportDate": "2026-12-29",
+      "latestReportReason": "코스닥신규상장에 따른 신규보고"
     },
     {
       "corpCode": "01950720",
@@ -92,6 +108,21 @@
       ],
       "latestReportDate": "2026-12-07",
       "latestReportReason": "신규 상장"
+    },
+    {
+      "corpCode": "00137058",
+      "corpName": "신일제약",
+      "stockCode": "012790",
+      "market": "코스닥",
+      "pefNetBuyShares": 1004174,
+      "pefNetBuyRatioPercent": 8.38,
+      "pefNetBuyValueKrw": 7195470720,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "더블유앤파트너스"
+      ],
+      "latestReportDate": "2026-12-29",
+      "latestReportReason": "특별관계자의 장내매수에 따른 보유주식 수 변동 보고"
     },
     {
       "corpCode": "01138595",
@@ -139,21 +170,6 @@
       "latestReportReason": "신규상장 및 매도"
     },
     {
-      "corpCode": "00137058",
-      "corpName": "신일제약",
-      "stockCode": "012790",
-      "market": "코스닥",
-      "pefNetBuyShares": 876233,
-      "pefNetBuyRatioPercent": 7.31,
-      "pefNetBuyValueKrw": 6201369150,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "더블유앤파트너스"
-      ],
-      "latestReportDate": "2026-12-24",
-      "latestReportReason": "특별관계자의 장내매수 및 특별관계자 간 시간외대량매매에 따른 보유주식 수 변동 보고"
-    },
-    {
       "corpCode": "00258102",
       "corpName": "지엔코",
       "stockCode": "065060",
@@ -167,21 +183,6 @@
       ],
       "latestReportDate": "2026-12-07",
       "latestReportReason": "제3자배정 유상신주 취득외 지분변동"
-    },
-    {
-      "corpCode": "01135039",
-      "corpName": "데스틴파워",
-      "stockCode": "273940",
-      "market": "코스닥",
-      "pefNetBuyShares": 940280,
-      "pefNetBuyRatioPercent": 6.54,
-      "pefNetBuyValueKrw": 8133422000,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "HB인베스트먼트"
-      ],
-      "latestReportDate": "2026-12-23",
-      "latestReportReason": "코스닥신규상장 및 장내매도에 따른 신규보고"
     },
     {
       "corpCode": "01860700",
