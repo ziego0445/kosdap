@@ -3,12 +3,12 @@
     "price": 180900.0,
     "session": "post_market",
     "trade_date": "2026-12-29",
-    "captured_at": "2026-12-29T07:24:21.591039+00:00"
+    "captured_at": "2026-12-29T07:39:20.319627+00:00"
   },
   "SKHYNIX": {
-    "price": 1161000.0,
+    "price": 1165000.0,
     "session": "post_market",
     "trade_date": "2026-12-29",
-    "captured_at": "2026-12-29T07:24:22.330712+00:00"
+    "captured_at": "2026-12-29T07:39:20.885021+00:00"
   }
 }
