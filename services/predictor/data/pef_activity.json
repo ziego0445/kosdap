@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:05:15.778145+00:00",
+  "generatedAt": "2026-12-31T15:05:08.486347+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -24,7 +24,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 3353117,
       "pefNetBuyRatioPercent": 23.33,
-      "pefNetBuyValueKrw": 34409216930,
+      "pefNetBuyValueKrw": 36382739780,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "HB인베스트먼트",
@@ -87,7 +87,7 @@
       "market": "코스닥",
       "pefNetBuyShares": 1486250,
       "pefNetBuyRatioPercent": 10.7,
-      "pefNetBuyValueKrw": 57369250000,
+      "pefNetBuyValueKrw": 74461125000,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "옐로씨프론티어2호사모투자"
@@ -111,13 +111,29 @@
       "latestReportReason": "신규 상장"
     },
     {
+      "corpCode": "00409140",
+      "corpName": "이원컴포텍",
+      "stockCode": "088290",
+      "market": "코스닥",
+      "pefNetBuyShares": 964000,
+      "pefNetBuyRatioPercent": 8.76,
+      "pefNetBuyValueKrw": 2332060000,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "디앤알파트너스",
+        "래인파트너스"
+      ],
+      "latestReportDate": "2026-12-31",
+      "latestReportReason": "5% 이상 보유에 따른 공시 의무 발생"
+    },
+    {
       "corpCode": "00137058",
       "corpName": "신일제약",
       "stockCode": "012790",
       "market": "코스닥",
       "pefNetBuyShares": 1006874,
       "pefNetBuyRatioPercent": 8.4,
-      "pefNetBuyValueKrw": 7121081790,
+      "pefNetBuyValueKrw": 7130226660,
       "pefNetBuyValueIsPartial": false,
       "pefReporters": [
         "더블유앤파트너스"
@@ -274,21 +290,6 @@
       ],
       "latestReportDate": "2026-12-18",
       "latestReportReason": "신규보고(5%이상 보유)"
-    },
-    {
-      "corpCode": "00109824",
-      "corpName": "대림통상",
-      "stockCode": "006570",
-      "market": "코스피",
-      "pefNetBuyShares": 74214,
-      "pefNetBuyRatioPercent": 0.49,
-      "pefNetBuyValueKrw": 150654420,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "디앤디파트너스"
-      ],
-      "latestReportDate": "2026-12-01",
-      "latestReportReason": "장내매수"
     },
     {
       "corpCode": "00145437",
