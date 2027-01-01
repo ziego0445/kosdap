@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:05:08.486347+00:00",
+  "generatedAt": "2027-01-01T15:05:11.970696+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -232,21 +232,6 @@
       "latestReportReason": "코스닥시장 신규상장"
     },
     {
-      "corpCode": "00684802",
-      "corpName": "에이플러스에셋",
-      "stockCode": "244920",
-      "market": "코스피",
-      "pefNetBuyShares": 371341,
-      "pefNetBuyRatioPercent": 1.64,
-      "pefNetBuyValueKrw": 5209914230,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "얼라인파트너스자산운용"
-      ],
-      "latestReportDate": "2026-12-02",
-      "latestReportReason": "장내매수에 따른 보유주식수 변동"
-    },
-    {
       "corpCode": "00360036",
       "corpName": "백금T&A",
       "stockCode": "046310",
@@ -305,6 +290,21 @@
       ],
       "latestReportDate": "2026-12-03",
       "latestReportReason": "1. 특별관계자 추가\n2. 공동보유 계약"
+    },
+    {
+      "corpCode": "00475985",
+      "corpName": "시너지이노베이션",
+      "stockCode": "048870",
+      "market": "코스닥",
+      "pefNetBuyShares": 0,
+      "pefNetBuyRatioPercent": 0.0,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "시너지파트너스"
+      ],
+      "latestReportDate": "2026-12-24",
+      "latestReportReason": "주식담보대출 전액 상환에 따른 주식담보계약 해지"
     }
   ]
 }
