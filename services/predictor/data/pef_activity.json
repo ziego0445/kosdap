@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:05:11.970696+00:00",
+  "generatedAt": "2027-01-02T15:01:50.979596+00:00",
   "lookbackDays": 30,
   "rows": [
     {
@@ -277,21 +277,6 @@
       "latestReportReason": "신규보고(5%이상 보유)"
     },
     {
-      "corpCode": "00145437",
-      "corpName": "아센디오",
-      "stockCode": "012170",
-      "market": "코스피",
-      "pefNetBuyShares": 5750,
-      "pefNetBuyRatioPercent": 0.06,
-      "pefNetBuyValueKrw": 20240000,
-      "pefNetBuyValueIsPartial": false,
-      "pefReporters": [
-        "에스투인베스트먼트01"
-      ],
-      "latestReportDate": "2026-12-03",
-      "latestReportReason": "1. 특별관계자 추가\n2. 공동보유 계약"
-    },
-    {
       "corpCode": "00475985",
       "corpName": "시너지이노베이션",
       "stockCode": "048870",
@@ -305,6 +290,21 @@
       ],
       "latestReportDate": "2026-12-24",
       "latestReportReason": "주식담보대출 전액 상환에 따른 주식담보계약 해지"
+    },
+    {
+      "corpCode": "00233653",
+      "corpName": "한국토지신탁",
+      "stockCode": "034830",
+      "market": "코스피",
+      "pefNetBuyShares": 0,
+      "pefNetBuyRatioPercent": 0.0,
+      "pefNetBuyValueKrw": 0,
+      "pefNetBuyValueIsPartial": false,
+      "pefReporters": [
+        "엠케이인베스트먼트"
+      ],
+      "latestReportDate": "2026-12-11",
+      "latestReportReason": " 보고자의 보유주식등에 관한 계약 변경"
     }
   ]
 }
